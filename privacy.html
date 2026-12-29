@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Política de Privacidad — HiMusic Recommender</title>
+  <meta name="google-site-verification" content="esRUyKhg3_vI3iFrsiiPbZ8uxq3_pWAVfj4PZy12oII" />
   <style>
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
@@ -24,12 +25,11 @@
     h2 { color: #9ad1ff; font-size: 1.15rem; margin-top: 24px; }
     a { color: #00ff66; }
   </style>
-  <meta name="google-site-verification" content="esRUyKhg3_vI3iFrsiiPbZ8uxq3_pWAVfj4PZy12oII" />
 </head>
 <body>
   <div class="card">
     <h1>Política de Privacidad (Privacy Policy) — HiMusic Recommender</h1>
-    <p><strong>Última actualización:</strong> 27 de diciembre de 2026</p>
+    <p><strong>Última actualización:</strong> 29 de diciembre de 2026</p>
 
     <p>
       Esta Política de Privacidad describe cómo <strong>HiMusic Recommender</strong>
@@ -39,15 +39,17 @@
     <h2>1. Datos que recopilamos y finalidad</h2>
     <ul>
       <li>
-        <strong>Inicio de sesión con Google (OAuth 2.0: <code>openid</code>, <code>email</code>, <code>profile</code>):</strong>
-        Utilizamos únicamente tu identificador básico de cuenta de Google y correo electrónico para autenticar tus solicitudes,
-        aplicar límites mensuales de uso justo y asociar tus listas guardadas. Los tokens de inicio de sesión se almacenan
-        únicamente en tu dispositivo cifrados con Android Keystore (AES-256-GCM). No solicitamos permisos sobre tu canal de YouTube.
+        <strong>Cuenta de correo electrónico (Amazon Cognito):</strong>
+        Para iniciar sesión puedes registrarte con cualquier dirección de correo electrónico y una contraseña gestionada
+        por Amazon Cognito (región AWS <code>eu-west-1</code>, Irlanda). Utilizamos tu identificador de usuario y correo
+        verificado únicamente para autenticar tus solicitudes, aplicar límites mensuales de uso justo y sincronizar tus
+        listas guardadas. Los tokens de sesión se almacenan en tu dispositivo cifrados mediante Android Keystore (AES-256-GCM).
+        No utilizamos inicio de sesión OAuth de Google ni solicitamos permisos sobre tu cuenta o canal de YouTube.
       </li>
       <li>
-        <strong>Consultas musicales e historial de listas:</strong>
+        <strong>Consultas musicales, preferencias e historial de listas:</strong>
         Los textos de búsqueda musical, preferencias y listas que decidas guardar se procesan en nuestra infraestructura
-        serverless en AWS (región <code>eu-west-1</code>, Irlanda) exclusivamente para generar recomendaciones y mostrarte tu historial.
+        serverless en AWS (<code>eu-west-1</code>) exclusivamente para generar recomendaciones y mostrarte tu historial.
       </li>
       <li>
         <strong>Búsqueda por voz (permiso <code>RECORD_AUDIO</code>):</strong>
@@ -62,7 +64,7 @@
       la API de Google Gemini para interpretar consultas musicales. Al usar la aplicación, aceptas quedar vinculado por los
       <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">Términos del Servicio de YouTube (YouTube Terms of Service)</a>.
       Puedes consultar la Política de Privacidad de Google en
-      <a href="http://www.google.com/policies/privacy" target="_blank" rel="noopener">http://www.google.com/policies/privacy</a>.
+      <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a>.
     </p>
     <p>
       No vendemos, alquilamos ni compartimos tus datos personales con terceros con fines publicitarios.
@@ -72,17 +74,19 @@
     <p>
       Todas las comunicaciones entre la app Android y nuestros servidores se realizan cifradas mediante HTTPS/TLS.
       Los trabajos temporales de búsqueda y contadores de uso caducan automáticamente (TTL), y puedes eliminar elementos
-      de tu historial directamente desde la pantalla <em>HIST</em> dentro de la aplicación.
+      individuales de tu historial desde la pantalla <em>HIST</em> dentro de la aplicación.
     </p>
 
     <h2 id="eliminacion-datos">4. Eliminación de cuenta y datos (Account &amp; Data Deletion)</h2>
     <p>
-      Puedes revocar el acceso de HiMusic Recommender a tu cuenta de Google en cualquier momento desde
-      <a href="https://myaccount.google.com/connections" target="_blank" rel="noopener">https://myaccount.google.com/connections</a>,
-      borrar tus listas guardadas desde la sección <em>HIST</em> de la aplicación, o solicitar la eliminación completa
-      de todos los datos asociados a tu cuenta escribiendo a nuestro correo de soporte indicando el email de tu cuenta Google.
-      Las solicitudes se procesan en un plazo máximo de 7 días.
+      Puedes eliminar de forma inmediata y permanente tu cuenta de usuario y <strong>todos los datos asociados</strong>
+      (credenciales en Amazon Cognito, correo electrónico, listas guardadas, historial de búsquedas, preferencias y registros
+      de uso, con <strong>0 días de retención adicional</strong>):
     </p>
+    <ul>
+      <li><strong>Desde la app Android:</strong> abre <strong>ACCT</strong> → pulsa <strong>DELETE ACCOUNT</strong> → confirma con <strong>CONFIRM DELETE ALL DATA</strong>.</li>
+      <li><strong>Desde la web (sin tener la app instalada):</strong> visita <a href="./delete-account.html">Eliminar cuenta y datos (Delete Account &amp; Data)</a> para borrar tu cuenta al instante o solicitar la baja por correo.</li>
+    </ul>
 
     <h2>5. Contacto</h2>
     <p>
@@ -90,7 +94,10 @@
       <strong>jesusdelucasr@hotmail.es</strong>
     </p>
 
-    <p><a href="./index.html">← Volver a la página principal de HiMusic Recommender</a></p>
+    <p>
+      <a href="./index.html">← Volver a la página principal</a> ·
+      <a href="./delete-account.html">Ir a Eliminación de Cuenta y Datos →</a>
+    </p>
   </div>
 </body>
 </html>
