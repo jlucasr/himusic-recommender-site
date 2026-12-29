@@ -46,24 +46,21 @@
     <ul>
       <li>Búsqueda musical inteligente por artista, género, década, año, estado de ánimo o álbum.</li>
       <li>Contraste y clasificación de canciones a partir de catálogos musicales públicos verificados.</li>
-      <li>Guardado opcional de listas e historial sincronizado con tu cuenta de Google.</li>
+      <li>Inicio de sesión con cualquier correo electrónico (Amazon Cognito) para sincronizar listas e historial.</li>
       <li>Reproducción directa en las apps oficiales de YouTube y YouTube Music sin descargar audio ni vídeo.</li>
+      <li>Eliminación inmediata de cuenta y de todos los datos del usuario desde la propia aplicación o vía web.</li>
     </ul>
 
-    <h2>Uso de datos de tu cuenta de Google</h2>
+    <h2>Cuenta y privacidad</h2>
     <p>
-      HiMusic Recommender ofrece inicio de sesión con Google (OAuth 2.0) y solicita únicamente los permisos
-      básicos <strong>openid</strong>, <strong>email</strong> y <strong>profile</strong>. Estos datos se usan solo para:
+      HiMusic Recommender utiliza autenticación por correo electrónico y contraseña mediante <strong>Amazon Cognito</strong>
+      (compatible con cualquier proveedor de correo: Gmail, Outlook, Yahoo, iCloud, etc.), sin solicitar permisos OAuth
+      sobre cuentas de Google, redes sociales ni canales de YouTube.
     </p>
-    <ul>
-      <li>Identificarte de forma segura ante nuestro servidor.</li>
-      <li>Asociar a tu cuenta las listas e historial que decidas guardar.</li>
-      <li>Aplicar límites mensuales de uso justo.</li>
-    </ul>
     <p>
-      No solicitamos acceso a tu canal de YouTube, tus correos, contactos ni archivos. No vendemos ni compartimos
-      tus datos con terceros. Puedes revocar el acceso en cualquier momento desde
-      <a href="https://myaccount.google.com/connections" target="_blank" rel="noopener">myaccount.google.com/connections</a>.
+      Puedes eliminar permanentemente tu cuenta y todos tus datos asociados en cualquier momento desde la aplicación
+      (botón <strong>ACCT → DELETE ACCOUNT</strong>) o desde nuestra
+      <a href="./delete-account.html">Página de Eliminación de Cuenta y Datos</a>.
     </p>
 
     <h2>English summary</h2>
@@ -73,17 +70,18 @@
       and opens the resulting playlist in the official YouTube or YouTube Music apps. No audio or video is downloaded.
     </p>
     <p>
-      <strong>Google user data:</strong> the app uses Google Sign-In with only the <em>openid</em>, <em>email</em> and
-      <em>profile</em> scopes, solely to authenticate requests to our backend, link saved playlists and history to the
-      user's account, and enforce monthly fair-use limits. We do not access YouTube channels, Gmail, contacts or files,
-      and we never sell or share user data. See our
-      <a href="https://jlucasr.github.io/himusic-recommender-site/privacy.html">Privacy Policy</a> for details.
+      <strong>Account &amp; user data:</strong> the app uses Amazon Cognito email and password sign-in (any email provider)
+      solely to authenticate requests, link saved playlists and history to your account, and enforce monthly fair-use limits.
+      Users can permanently delete their account and all associated data at any time inside the app
+      (<strong>ACCT → DELETE ACCOUNT</strong>) or via our
+      <a href="./delete-account.html">Account &amp; Data Deletion page</a>.
     </p>
 
     <footer>
       <p>
         Documentos legales:
-        <a href="https://jlucasr.github.io/himusic-recommender-site/privacy.html">Política de Privacidad (Privacy Policy) y Eliminación de Datos</a>
+        <a href="./privacy.html">Política de Privacidad (Privacy Policy)</a> ·
+        <a href="./delete-account.html">Eliminación de Cuenta y Datos (Delete Account)</a>
       </p>
     </footer>
   </div>
